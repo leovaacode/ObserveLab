@@ -220,6 +220,7 @@ O ObserveLab demonstra que monitoramento, logs e observabilidade são complement
 - Rharume Neres
 - Erick Douglas
 - Kayo Rodrigues
+- Giovanna Cardoso
 
 **IFNMG — Campus Salinas | Bacharelado em Sistemas de Informação | WEB II | 2026**
 
